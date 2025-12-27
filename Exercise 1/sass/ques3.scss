@@ -1,0 +1,46 @@
+body{
+    background: url(../pictures/2393586.jpg)  center no-repeat ;
+    background-size: cover;
+    font-size: 1.5rem;
+    box-sizing: border-box;
+}
+
+
+.div3{
+    margin: 150px auto;
+    background-color: #81815d;
+    border-radius:1rem ;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border:1px black solid;
+
+        input{
+            border:1px black solid;
+            size: 1rem;  
+            height: 2.5rem;
+            border-radius: 0.5rem;
+            margin-top: 0.5rem;
+
+        }
+
+        button{
+            direction: rtl;
+            border:1px black solid;
+            size: 1rem;  
+            height: 2rem;
+            border-radius: 0.5rem;
+            margin-top: 0.5rem;
+            cursor: pointer;
+
+        }
+
+        #star{
+            border: 1px solid black;
+            margin: 0.5rem;
+            padding: 1rem;
+        }
+
+      
+}
